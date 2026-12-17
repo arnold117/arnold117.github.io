@@ -1,13 +1,17 @@
 ---
 layout: post
 title: "Automate the evidence, never the verdict"
+description: "Design notes from building Cui: why an AI research tool should automate evidence-gathering aggressively, and never automate verdicts."
 date: 2026-10-15
-tags: [Cui, AI Tools, LLM, Research Tools, Design]
+featured: true
+tags: [Research Tools, AI, Design]
 giscus_comments: true
 author: Arnold
 toc:
-    sidebar: right
+  sidebar: right
 ---
+
+*中文版：[自动化取证，永不自动化定见](/notes/automate-evidence-never-verdicts-zh/)*
 
 *Design notes from building Cui, a research tool that argues with you, and the rule that ended up shaping almost every other decision in it.*
 

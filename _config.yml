@@ -197,6 +197,9 @@ collections:
   projects:
     output: true
     permalink: /:collection/:title/
+  notes:
+    output: true
+    permalink: /:collection/:title/
 
 announcements:
   enabled: true
@@ -274,6 +277,12 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: ""
+      type: "notes"
+    values:
+      layout: post
+      related_posts: false
 
 sass:
   style: compressed

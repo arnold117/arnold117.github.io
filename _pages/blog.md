@@ -87,6 +87,8 @@ This picks the highest-count tags iteratively without requiring external filters
     </ul>
     <div style="margin-top:0.5rem">
       <a href="{{ '/tags/' | relative_url }}">View all tags</a>
+      &nbsp;&middot;&nbsp;
+      <a href="{{ '/notes/' | relative_url }}">Chinese Notes &amp; Earlier Tutorials (中文笔记)</a>
     </div>
 
   </div>
@@ -109,7 +111,7 @@ This picks the highest-count tags iteratively without requiring external filters
 <div class="float-right">
 <i class="fa-solid fa-thumbtack fa-xs"></i>
 </div>
-<h3 class="card-title text-lowercase">{{ post.title }}</h3>
+<h3 class="card-title">{{ post.title }}</h3>
 <p class="card-text">{{ post.description }}</p>
 
                     {% if post.external_source == blank %}

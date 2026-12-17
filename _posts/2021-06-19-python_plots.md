@@ -1,85 +1,80 @@
 ---
 layout: post
-title: "简单好用的Python论文绘图专用工具包-SciencePlots"
+title: "Publication-Ready Scientific Figures in Python with SciencePlots"
+description: "Using SciencePlots with Matplotlib to produce clean, journal-ready figures (updated for SciencePlots v2)."
 date: 2021-06-19
-tags: [Python]
+last_updated: 2026-12-17
+tags: [Research Tools, Python]
 giscus_comments: true
 author: Arnold
-# toc: true
+toc:
+  sidebar: right
 ---
 
-对于一篇优质的论文而言，除了好的idea之外，好的绘图可以给人眼前一亮的感觉，让审稿人和读者一下子就可以记住你的论文和实验结果，为论文接收和被他人引用创造机会。
+Clear figures often determine whether a reviewer immediately grasps your experimental results. While proprietary tools like MATLAB, OriginLab, and SPSS produce polished plots out of the box, Matplotlib's default styling needs noticeable tuning before it looks ready for a manuscript.
 
-<!-- more -->
+[SciencePlots](https://github.com/garrettj403/SciencePlots) is a lightweight collection of Matplotlib stylesheets tailored for scientific papers (including `science`, `ieee`, `nature`, and colorblind-safe palettes).
 
-现在市场上的绘图工具很多，MATLAB, OriginLab, SPSS等。无一例外，提到的都是闭源的商业软件。而Python和R语言使用默认设置绘制的图都多多少少有些。。你懂的。各类设置可能对初学者不太友好，在这种情况下，使用SciencePlots可以减轻你的负担，绘制的插图也看得比较舒服。
+## Installation
 
-SciencePlots是一个专门为科研论文打造的轻量化的绘图工具包，安装SciencePlots最简单的方式是使用pip，使用的指令为：
+Install the latest stable release from PyPI:
 
 ```bash
-# 安装最新版
-pip install git+https://github.com/garrettj403/SciencePlots.git
-
-# 安装稳定版
 pip install SciencePlots
 ```
 
-同时，该包使用 $\LaTeX$ 渲染，需要自行安装相关的LaTex支持包，比如，Windows端推荐使用[MikTex](https://miktex.org/)
+By default, SciencePlots uses LaTeX to render text and equations, so you will need a local TeX distribution (TeX Live on Linux, MacTeX on macOS, or MiKTeX on Windows). If you do not have LaTeX installed, you can add `'no-latex'` to the style list as shown below.
 
-安装完成后，使用SciencePlots也非常简单，只需要导入matplotlib工具包，选择相应的style即可。  
-例如，如果想要给Science投稿，那么只需要引入下列的主题：
+## Basic Usage (SciencePlots v2+)
 
-```python
-import matplotlib.pyplot as plt
+> **Update note:** Starting with SciencePlots v2.0, you must explicitly `import scienceplots` so the stylesheets are registered with Matplotlib.
 
-plt.style.use('science')
-```
-
-如果想使用IEEE格式，则只需要：
+Apply a style globally:
 
 ```python
 import matplotlib.pyplot as plt
+import scienceplots
 
-plt.style.use('science', 'ieee')
+# Base scientific style
+plt.style.use(['science'])
+
+# IEEE format (note the list brackets; later styles override earlier ones)
+plt.style.use(['science', 'ieee'])
+
+# Without a local LaTeX installation
+plt.style.use(['science', 'no-latex'])
 ```
 
-但是需要注意的是，IEEE的格式会覆盖一些Science的风格，例如列宽，行距等。
+## Before and After Comparison
 
-接下来，用一些例子来展示一下SciencePlots的用法和具体的效果，首先，引入一些初始的数据并进行绘制。
+Consider plotting a simple family of curves:
 
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
+import scienceplots
 
 def model(x, p):
-   return x ** (2 * p + 1) / (1 + x ** (2 * p))
+    return x ** (2 * p + 1) / (1 + x ** (2 * p))
 
 x = np.linspace(0.75, 1.25, 201)
 ```
 
-如果不使用SciencePlots, 使用Matplotlib：
+With default Matplotlib settings:
 
 ```python
 fig, ax = plt.subplots()
-
 for p in [10, 15, 20, 30, 50, 100]:
     ax.plot(x, model(x, p), label=p)
-
 ax.legend(title='Order')
-ax.set(xlabel='Voltage (mV)')
-ax.set(ylabel='Current ($\mu$A)')
+ax.set(xlabel='Voltage (mV)', ylabel=r'Current ($\mu$A)')
 ax.autoscale(tight=True)
-fig.savefig('./fig1.jpg', dpi=300)
+fig.savefig('default.jpg', dpi=300)
 ```
 
-则产生的图片是这样的：
-![](/assets/img/post/2021/06/20/fig.jpg){: style="max-width: 100%; height: auto;" }  
-是不是很，，对吧。
+![Default Matplotlib output](/assets/img/post/2021/06/20/fig.jpg){: style="max-width: 100%; height: auto;" }
 
-而使用SciencePlots的话，则有这样的效果：
-![](/assets/img/post/2021/06/20/fig1.jpg){: style="max-width: 100%; height: auto;" }  
-无论是坐标轴的刻度线，字体都变得高大上了很多。  
-具体是这样实现的：
+Using `plt.style.context(['science'])` keeps the styling scoped cleanly to a single figure:
 
 ```python
 with plt.style.context(['science']):
@@ -87,14 +82,11 @@ with plt.style.context(['science']):
     for p in [10, 15, 20, 30, 50, 100]:
         ax.plot(x, model(x, p), label=p)
     ax.legend(title='Order')
-    ax.set(xlabel='Voltage (mV)')
-    ax.set(ylabel='Current ($\mu$A)')
+    ax.set(xlabel='Voltage (mV)', ylabel=r'Current ($\mu$A)')
     ax.autoscale(tight=True)
-    fig.savefig('figures/fig1.jpg', dpi=300)
+    fig.savefig('science_style.jpg', dpi=300)
 ```
 
-想要了解更多有关SciencePlots的内容，可以去SciencePlots的官方Github了解更多。[Github链接](https://github.com/garrettj403/SciencePlots)
+![SciencePlots styled output](/assets/img/post/2021/06/20/fig1.jpg){: style="max-width: 100%; height: auto;" }
 
-此文就到此结束啦！欢迎大家在评论区留言哦ヾ(^▽^\*)))  
-Ciallo～(∠・ω< )⌒☆​  
-写文不易，如果你觉得我的文章对你有帮助，欢迎[打赏](https://arnold117.github.io/likes/)！
+Inward ticks, serif typography, and restrained line weights make the figure immediately closer to journal standards—without maintaining dozens of manual `rcParams` lines in every script. See the [SciencePlots repository](https://github.com/garrettj403/SciencePlots) for additional presets (`nature`, `scatter`, `grid`, and color-cycle variants).
