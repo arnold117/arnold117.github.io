@@ -8,11 +8,11 @@ middle_name:
 last_name: Zhou
 email: yanuo.zhou@outlook.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic website of Yanuo (Arnold) Zhou (周亚诺). Research interests in ML for Digital Phenotyping, Wearable Sensing, and Light & Health.
+  Academic website of Yanuo (Arnold) Zhou (周亚诺). Research interests in AI for Health & Biomedicine, LLM Evaluation, Digital Phenotyping, and Precision Medicine.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: machine-learning, digital-phenotyping, wearable-sensing, light-health, academic-website # add your own keywords or leave empty
+keywords: ai-for-health, llm-evaluation, digital-phenotyping, precision-medicine, machine-learning, academic-website # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: lemon.ico # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -150,8 +150,8 @@ related_blog_posts:
 giscus:
   repo: arnold117/arnold117.github.io # <your-github-user-name>/<your-github-repo-name>
   repo_id: MDEwOlJlcG9zaXRvcnkyODM3MzgyMDQ= # leave empty or specify your repo_id (see https://giscus.app/)
-  category: Comments # name of the category under which discussions will be created
-  category_id: # leave empty or specify your category_id (see https://giscus.app/)
+  category: General # name of the category under which discussions will be created
+  category_id: DIC_kwDOEOmAXM4CxdQq # leave empty or specify your category_id (see https://giscus.app/)
   mapping: title # identify discussions by post title
   strict: 1 # use strict identification mode
   reactions_enabled: 1 # enable (1) or disable (0) emoji reactions
@@ -161,7 +161,7 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # unused
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
@@ -257,7 +257,6 @@ plugins:
   - jekyll-feed
   - jekyll-get-json
   - jekyll-imagemagick
-  - jekyll-jupyter-notebook
   - jekyll-link-attributes
   - jekyll-minifier
   - jekyll-paginate-v2
@@ -303,7 +302,7 @@ jekyll-archives:
     tag: "/blog/tag/:name/"
     category: "/blog/category/:name/"
 
-display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
+display_categories: [] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
@@ -311,7 +310,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Zhou, Z.]
-  first_name: [Yanuo, Y.]
+  first_name: [Yanuo, Y., "Y. N."]
 
   style: apa
   locale: en
@@ -340,7 +339,7 @@ enable_publication_badges:
   altmetric: true # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
   dimensions: true # Dimensions badge (Customization options: https://badge.dimensions.ai/)
   google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
-  inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
+  inspirehep: false # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
@@ -370,7 +369,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: 4 # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.
@@ -625,22 +624,19 @@ third_party_libraries:
     version: "5.16.3"
 
 # -----------------------------------------------------------------------------
-# Get external JSON data
+# Get external JSON data (single source of truth for /cv/)
 # -----------------------------------------------------------------------------
 
 jekyll_get_json:
   - data: resume
-    json: assets/json/resume.json # it can also be an url
+    json: assets/json/resume.json
 jsonresume:
   - basics
   - work
   - education
   - publications
   - projects
-  - volunteer
   - awards
-  - certificates
   - skills
   - languages
   - interests
-  - references

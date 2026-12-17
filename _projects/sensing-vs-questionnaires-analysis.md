@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Can Passive Sensing Replace Questionnaires for Mental Health Prediction?
-description: Three-study head-to-head comparison (N=1,559) of personality questionnaires vs. continuous passive smartphone/wearable sensing across 15 study–outcome combinations (mental health and academic)
+title: Can Passive Sensing Match Personality Questionnaires for Predicting Mental Health Symptoms?
+description: Between-person comparison across two primary U.S. university cohorts (NetHealth, GLOBEM) plus a pilot (StudentLife) benchmarking four passive sensing domains against brief personality questionnaires
 # img: assets/img/sensing-vs-questionnaires.jpg
 importance: 2
 category: ai-health
@@ -13,89 +13,64 @@ toc:
 
 ## Overview
 
-A three-study head-to-head comparison across three universities (N=1,559) testing whether weeks of continuous passive smartphone and wearable sensing can replace brief personality questionnaires for predicting mental health and academic performance. The central finding: **personality beats sensing in all 11 primary comparisons**, and sensing adds almost nothing beyond personality. The result holds across traditional ML, deep learning (MLP, 1D-CNN), and time-series foundation-model embeddings (MOMENT).
+A systematic **between-person** head-to-head benchmark comparing brief personality questionnaires (BFI-44 / BFI-10, 1–5 minutes) against weeks of continuous passive sensing across four widely studied behavioral domains (activity, sleep, location, and phone/communication logs) in two primary U.S. university cohorts — **NetHealth** (Study 2, matched N = 363–365; GPA N = 135) and **GLOBEM** (Study 3, matched N = 588–594) — plus a small pilot cohort (**StudentLife**, Study 1, matched N = 27) reported descriptively.
 
-## Research Question
+The central finding: **personality outperformed level-based passive sensing on all 10 primary mental-health outcomes**, and adding level-based sensing produced no reliable cross-validated gain beyond personality. Neither modality predicted registrar-recorded GPA out-of-fold. Tuned nonlinear models and masked daily deep sequence models did not recover level-based sensing signal, whereas night-to-night **sleep dispersion** recovered modest depression variance in GLOBEM (R² = .06) with no significant gain over personality and did not replicate in NetHealth.
 
-Despite a decade of investment in passive sensing for mental health, the premise that behavioral signals from phones and wearables can replace or augment self-report has rarely been tested against a brief questionnaire in the same people. This project asks the head-to-head question: under what conditions, if any, does passive sensing add value beyond a brief personality questionnaire?
+## Research Questions
 
-## Studies
+1. **Between-person head-to-head**: How does a brief personality questionnaire compare against weeks of level-based passive sensing in predicting mental-health symptoms and GPA?
+2. **Incremental validity**: Does adding level-based passive sensing provide reliable cross-validated predictive value beyond personality?
+3. **Richer representations & expressive models**: Do high-dimensional raw features, dispersion/rhythm indices, fold-internal tuned nonlinear models, or masked daily deep sequence models recover between-person signal missed by linear level-based composites?
 
-| | Study 1: StudentLife | Study 2: NetHealth | Study 3: GLOBEM |
+## Cohorts
+
+| | Study 1: StudentLife (Pilot) | Study 2: NetHealth (Primary) | Study 3: GLOBEM (Primary) |
 |---|---|---|---|
-| **University** | Dartmouth (2013) | Notre Dame (2015–2019) | U. Washington (2018–2021) |
-| **N** | 28 | 722 | 809 |
-| **Personality** | BFI-44 | BFI-44 | BFI-10 |
-| **Sensing** | 13 modalities, 87 features | Fitbit + comm logs, 28 features | Fitbit + phone + GPS, 19 features + 2,597 RAPIDS |
-| **MH outcomes** | PHQ-9, PSS, Loneliness | CES-D, STAI, BAI, Loneliness, Self-esteem | BDI-II, STAI, PSS-10, CESD, UCLA |
-| **Academic** | GPA | GPA | — |
-
-Together: 3 universities, 3 time periods (2013–2021), 15 study–outcome combinations, 4 ML algorithms plus deep learning, and 44 robustness analyses.
+| **University** | Dartmouth (2013) | Notre Dame (2015–16, W1) | U. Washington (2018–21, 4 cohorts) |
+| **Dataset N** | 48 enrolled (46 survey, 28 w/ GPA) | 722 enrolled (719 BFI) | 809 survey person-yr (497 unique) |
+| **Matched N** | 27 (descriptive only) | 363–365 (GPA 135) | 588–594 |
+| **Personality** | BFI-44 (α .71–.86) | BFI-44 (α .78–.87) | BFI-10 |
+| **Sensing** | Phone (8 composites, 31 raw) | Fitbit + Phone (3 composites, 17 raw) | Fitbit + Phone + GPS (5 composites, 19 raw; 1,258 RAPIDS) |
+| **Outcomes** | PHQ-9, PSS-10, UCLA, GPA | CES-D, STAI-Trait, BAI, SELSA, Self-Esteem, GPA | BDI-II, STAI-State, PSS-10, CES-D (9-item), UCLA |
 
 ## Key Results
 
-### Questionnaires dominate at the population level
+### Between-person prediction & incremental validity
 
-- Personality wins **all 11 primary comparisons** (14/15 including the exploratory 28-person sample; the one exception, Study 1 PHQ-9, is attributed to small-sample overfitting). Personality-only R² = .08–.54; sensing-only R² ≤ .01 in every primary comparison
-- Two BFI Neuroticism items, selected inside nested CV, reach R² = .36 for Study 2 depression (CES-D) vs. −.12 for 28 raw sensing features. One of the items overlaps almost completely with depression-scale content, so this marks the ceiling of personality's construct-proximity advantage, not a recommended screening protocol
-- **Neuroticism** is the top SHAP predictor in all **8** mental-health study–outcome–model combinations of Studies 2–3
-- **Conscientiousness** is the top SHAP predictor of GPA across all four model types in the two samples with registrar GPA (Studies 1–2)
-- Deep learning does not rescue sensing: MLP, 1D-CNN and MOMENT never beat Ridge; MOMENT foundation-model embeddings R² = −1.0 to −1.7
-- Sensing features are **highly reliable** (ICC(3,k) = 0.73–0.98) — the problem is construct relevance, not measurement quality
+- **All 10 primary mental-health outcomes**: personality outperformed level-based sensing across Studies 2 and 3 (personality cross-validated R² = .07–.54 vs. sensing R² ≤ .01; 95% Nadeau–Bengio CIs of all differences excluded 0). Neither modality predicted registrar-recorded GPA out-of-fold in Study 2 (personality R² = .01, sensing −.03, raw .04).
+- **No reliable incremental gain**: across all 11 primary outcomes, adding level-based sensing to personality yielded cross-validated ΔR² = −.013 to +.010 (all Nadeau–Bengio p > .06); 95% upper bounds exclude level-based sensing gains above .037 across mental-health outcomes (> .053 for GPA).
+- **Symptom-cutoff classification**: across 5 established cutoffs (unified logistic regression, 10 × 10 repeated stratified CV, fold-internal PCA and inner-5-fold Youden thresholds, 2,000 stratified bootstraps), personality alone achieved mean AUC = .74 (range .66–.87) versus sensing alone mean AUC = .56 (range .53–.58). Adding sensing produced 0/5 paired DeLong AUC improvements (and slightly lowered Study 2 STAI-Trait ≥ 45 AUC by .008, p<sub>BH</sub> = .023).
 
-### Sensing adds little beyond personality
+### Sensitivity & mechanism checks
 
-- Sensing added significant value in **1/8** incremental-validity tests (Study 3 BDI-II, ΔR² = .024) and **0/5** DeLong AUC tests after Benjamini–Hochberg FDR
-- None of the 44 robustness analyses changed the result; results stayed flat across 7–92-day windows
-
-### Within-person signal
-
-In a time-aligned panel (weekly PHQ-4 matched to 7-day sensing windows; 3,149 person-weeks), sensing reached R² = .011 vs. personality .072. Within person, however, 17% of participants (N = 392) had a person-specific sensing–mood R² > .30, so sensing may still be useful for individually calibrated monitoring.
+- **Content overlap & Neuroticism**: personality's advantage persisted after removing semantically overlapping BFI-44 items in Study 2 (P − S = +.15 to +.44) and when predicting outcomes collected *after* the sensing window (Study 2 Wave 2 and Study 3 post-term: P R² = .08–.34, S −.03 to +.03, all incremental p ≥ .149), though the advantage depended largely on Neuroticism.
+- **High-dimensional, nonlinear, and deep sequence models**: tuned Ridge on 1,258 RAPIDS features (R² = −.05 to +.02), fold-internal tuned nonlinear models (Random Forest, SVR, Gradient Boosting: sensing R² = −.07 to +.01), masked daily 1D-CNN (R² = −.04 to +.03), inference-mode frozen MOMENT embeddings with tuned Ridge (R² = −.02 to −.01), and daily Fitbit heart-rate summaries in Study 2 (ΔR² = −.015 to +.012, all p ≥ .079) did not recover level-based sensing signal.
+- **Dispersion & rhythm indices**: night-to-night sleep dispersion recovered modest depressive-symptom variance in Study 3 (BDI-II R² = .060, 9-item CES-D R² = .056; sleep-duration SD r = .27–.28), with non-significant incremental gain over personality (ΔR² = +.035, p = .137; +.048, p = .115), and did not replicate in Study 2 (all R² ≤ 0).
+- **Within-person check**: in Study 3's weekly PHQ-4 panel, forward temporal holdout forecasts (N = 294, 835 forecasts) did not reliably exceed the within-person permutation null (14.3% vs. 11.7% null, median skill −1.09), and pooled fixed-effects within-person R² was .011 (N = 455, 3,658 person-weeks).
+- **Selection bias**: in Study 2, students with complete sensing were systematically higher in Conscientiousness (SMD = +.41) and Self-Esteem (+.29) and lower in Neuroticism (−.23) than excluded peers (p ≤ .002); Study 3 showed no clear differences (\|SMD\| ≤ .16).
 
 ## Methodology
 
-### Pipeline
-- **Feature extraction** across 13 modalities for Study 1 (87 features); Fitbit + communication for Study 2 (28); Fitbit + phone + GPS for Study 3 (19 curated + 2,597 RAPIDS)
-- **4 ML algorithms** in parallel: Elastic Net, Ridge, Random Forest, SVR; plus MLP, 1D-CNN and MOMENT foundation-model embeddings
-- **Repeated 5-fold cross-validation** (5 × 5; leave-one-out for Study 1) with permutation tests; nested F-tests for incremental validity and DeLong tests for AUC, each with Benjamini–Hochberg FDR
-- **SHAP analysis** for cross-model feature importance; LPA, mediation, and PLS-SEM for Study 1 supplementary
+- **Strict fold-internal preprocessing**: per-modality PCA composites, regularization (α), nonlinear hyperparameters, and classification thresholds (Youden's J) are fit strictly inside training folds.
+- **Primary regression**: nested Ridge pipeline (5 × 5 repeated CV for Studies 2–3; 3 × 3 CV for descriptive Study 1) with variance-corrected Nadeau–Bengio resampled t-tests.
+- **Classification**: unified logistic regression (10 × 10 repeated stratified CV) with stratified participant bootstrap CIs and Benjamini–Hochberg FDR across paired DeLong tests.
+- **Sensitivity suite**: 9 targeted checks covering high-dimensional RAPIDS, nonlinear models, masked daily 1D-CNN & MOMENT, dispersion/rhythm features, content overlap & Neuroticism ablation, post-sensing outcomes, daily heart rate, within-person prediction, and analytic power.
 
-### Robustness
-44 supplementary checks covering reliability, ablation, RAPIDS comparison, idiographic prediction, missingness-as-signal, dose–response (7–92 days), within-person tracking, prospective change, cross-study transfer, residualized prediction, reverse prediction, demographic controls, COVID exclusion, and more.
+## Scope & Limitations
 
-### Reproducibility
-Three universities, four cohorts (GLOBEM INS-W_1 through INS-W_4), two BFI variants, seven mental health instruments.
-
-## Technical Stack
-
-| Component | Technology |
-|-----------|------------|
-| Language | Python 3.11+ |
-| ML | scikit-learn, XGBoost, statsmodels |
-| Deep Learning | PyTorch 2.11+ (MPS), 1D-CNN, MOMENT foundation model (`momentfm`) |
-| Interpretability | SHAP, permutation importance, PLS-SEM, LPA (Gaussian mixture) |
-| Statistics | FDR correction, bootstrap mediation, random-effects meta-analysis |
-| Data | StudentLife, NetHealth, GLOBEM (4 cohorts) |
-
-## Project Structure
-
-Five-layer script organization: shared utilities → data preparation → core analyses → robustness checks (44 supplementary analyses) → publication materials. Seven-chapter report covering each study individually, cross-study synthesis, clinical utility, and grand synthesis.
-
-## Limitations
-
-- All three datasets are college-age cohorts; generalization to clinical or older populations is untested
-- "Personality wins" reflects between-person prediction at the population level; idiographic deployment remains an open opportunity
-- Sensing modalities are heterogeneous across studies (different devices, sampling rates, derived features)
-- 27-person Study 1 result for PHQ-9 (sensing R² = 0.20) does not replicate at scale — small-N overfitting cautionary tale
+- Findings apply strictly to **between-person** prediction in subclinical U.S. university cohorts using four behavioral sensing domains (activity, sleep, location, phone/communication logs, plus daily heart rate in Study 2).
+- They do not generalize to speech, natural-language/social-media streams, or continuous high-frequency physiological sensing (e.g., continuous PPG/EDA/ECG), nor do they rule out within-person utility in denser clinical cohorts.
+- Cross-validated upper bounds exclude level-based sensing gains above roughly 4% of variance rather than proving an exact zero effect.
 
 ## Authors
 
 Yanuo Zhou (first and co-corresponding author) and Cyrus Su Hui Ho (co-corresponding author), Department of Psychological Medicine, Yong Loo Lin School of Medicine, National University of Singapore.
 
-## GitHub Repository
+## Code Availability
 
-[sensing-vs-questionnaires-analysis](https://github.com/arnold117/sensing-vs-questionnaires-analysis)
+The analysis code repository is prepared and will be made public upon revision / publication release.
 
 ## Timeline
 
-**Duration**: November 2025 – April 2026 (Independent research project). Manuscript submitted to *IEEE JBHI*; currently under review.
+**Duration**: November 2025 – Present. Manuscript submitted to *IEEE JBHI* (April 2026); currently under review.

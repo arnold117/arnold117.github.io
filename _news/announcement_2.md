@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Submitted our head-to-head comparison of passive smartphone sensing and personality questionnaires for mental-health prediction (three university samples, N = 1,559) to *IEEE JBHI*; now under review.
+Submitted our between-person comparison of passive sensing and personality questionnaires for mental-health prediction across U.S. university cohorts to *IEEE JBHI*; currently under review.

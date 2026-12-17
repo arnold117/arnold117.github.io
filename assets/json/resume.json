@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "ZHOU, YANUO (Arnold)",
-    "label": "Research Scientist & ML Engineer",
+    "label": "Researcher & Algorithm Engineer | AI for Health & LLM Evaluation",
     "image": "",
     "email": "yanuo.zhou@outlook.com",
     "url": "https://arnold117.github.io/",
-    "summary": "MSc in Precision Health and Medicine (NUS) with expertise in machine learning, biomarker discovery, wearable signal processing, and reproducible ML pipelines. Focused on building audit-ready workflows for biomedical applications.",
+    "summary": "MSc in Precision Health and Medicine (NUS, PRECISE Scholarship) building multi-agent LLM systems, evaluation and audit workflows, and machine-learning pipelines for digital phenotyping, multi-omics, and biomedicine.",
     "location": {
       "city": "Singapore",
       "countryCode": "SG"
@@ -20,6 +20,11 @@
         "network": "LinkedIn",
         "username": "yanuo-zhou-204055254",
         "url": "https://linkedin.com/in/yanuo-zhou-204055254"
+      },
+      {
+        "network": "ORCID",
+        "username": "0000-0003-1114-9743",
+        "url": "https://orcid.org/0000-0003-1114-9743"
       }
     ]
   },
@@ -29,11 +34,12 @@
       "position": "Algorithm Engineer",
       "startDate": "2026-03-01",
       "endDate": "present",
-      "summary": "Sole engineer building an LLM-based regulatory document comparison system from scratch, focused on cheat-free evaluation design and multi-agent quality control for high-stakes document generation.",
+      "summary": "Lead developer of an LLM system for medical-device and drug regulatory submissions (EU MDR CER; CTD Module 2.3), focused on evaluation auditing and deterministic no-fabrication release gating.",
       "highlights": [
-        "Diagnosed evaluation leakage in an LLM document-comparison system (97.2% reported vs ~17% true accuracy) and built a cheat-free k-vote semantic judgment primitive to fix it",
-        "Found that an 81% downstream comparison-accuracy metric was masking a 17% upstream extraction-accuracy problem in a multi-stage LLM pipeline; redesigned the audit process to check pipeline stages in causal order",
-        "Redesigned LLM-as-judge redundancy around lens diversity (one evaluator per rubric dimension) instead of repeated runs of a single evaluator, to catch blind spots a generalist judge would miss"
+        "Built the regulatory document writing and comparison LLM system from the first commit; delivered the CER workflow to business acceptance and CTD M2.3 on schedule",
+        "Audited outputs item by item against gold-standard reference documents, uncovering metric inflation from gold-fitted matching rules and upstream extraction errors masked by downstream metrics; adopted upstream-first auditing",
+        "Measured a multi-role LLM review panel against real defects and moved release gating to deterministic no-fabrication and provenance checks plus human review",
+        "Mentor three new hires on technical onboarding and workflows; run peer adversarial reviews of specs, code, and PRs"
       ]
     },
     {
@@ -41,11 +47,11 @@
       "position": "Research Assistant (Part-time)",
       "startDate": "2026-01-01",
       "endDate": "present",
-      "summary": "Part-time research assistant alongside a full-time algorithm engineer role, supporting mental-health digital phenotyping research.",
+      "summary": "Part-time research assistant alongside a full-time algorithm engineer role, working on digital phenotyping and mental-health prediction.",
       "highlights": [
-        "Owned the end-to-end data analysis for a three-institution comparative study (N=1,559) on passive sensing vs. personality questionnaires for mental-health prediction; first-author manuscript under review at IEEE JBHI",
-        "Built and maintained a large-scale public data-acquisition pipeline (10M+ records) for an active, IRB-approved mental-health research program",
-        "Supervisor: Asst Prof Cyrus Su Hui Ho (NUS Dept of Psychological Medicine; NUH Senior Consultant Psychiatrist)"
+        "Owned the end-to-end data analysis for a between-person comparative study across two primary U.S. university cohorts (NetHealth, GLOBEM) plus a pilot (StudentLife) on passive sensing vs. personality questionnaires for mental-health prediction; first- and co-corresponding-author manuscript under review at IEEE JBHI",
+        "Lead data analysis for a second, unpublished study on the NetHealth cohort",
+        "Built and maintain a large-scale public data-acquisition pipeline (10M+ records) supporting an active, IRB-approved mental-health research program"
       ]
     },
     {
@@ -53,41 +59,43 @@
       "position": "Research Assistant",
       "startDate": "2024-08-01",
       "endDate": "2025-10-01",
-      "summary": "Developing reproducible ML pipelines for wearable spectral data analysis with focus on circadian health digital phenotyping.",
+      "summary": "Clinical-study operations and reproducible machine-learning pipelines for wearable spectral data and circadian health.",
       "highlights": [
-        "Multi-sensor fusion and feature engineering for wearable spectral data",
-        "Circadian health digital phenotyping and biomarker discovery",
-        "Reproducible ML pipelines with audit-ready workflows",
-        "Supervisor: Prof. Dr. Manuel Spitschan (Technical University of Munich)"
+        "Supported operations for a clinical study of light exposure, sleep-wake cycles, and cardiovascular health in older adults: participant recruitment and onboarding, wearable deployment, data quality control, and cross-session log checks",
+        "Completed MSc capstone classifying hourly light exposure (natural vs. artificial) from a public wearable spectroradiometer dataset using participant-wise cross-validation"
       ]
     },
     {
-      "name": "Key Laboratory of Non-Destructive Testing, Ministry of Education, China",
-      "position": "Research Assistant",
+      "name": "Key Laboratory of Non-Destructive Testing, Ministry of Education, China (NCHU)",
+      "position": "Undergraduate Research Assistant",
       "startDate": "2019-10-01",
       "endDate": "2023-06-01",
-      "summary": "Diverse research projects spanning wearable sensors, signal processing, and medical imaging.",
+      "summary": "Undergraduate research spanning wearable microfluidic biosensors, optical sensing, and biomedical instrumentation.",
       "highlights": [
-        "Wearable optical sweat analytics with microfluidics and colourimetry",
-        "ECG & EEG real-time signal detection systems",
-        "U-Net segmentation for dermatology imaging",
-        "Intelligent tunnel multi-parameter monitoring systems",
-        "Signal processing, computer vision, and embedded systems development"
+        "Led a National Innovation Project on non-invasive wearable sweat cortisol monitoring using Tesla-valve microfluidics and RGB colorimetry (>320 samples); co-authored a Talanta (2022) paper",
+        "Contributed to fluorescence-based tunnel fire-safety monitoring and microfluidic concentration gradient chip projects (co-authored Chinese Journal of Medical Physics, 2021)"
       ]
     }
   ],
-  "volunteer": [],
   "education": [
     {
-      "institution": "National University of Singapore (NUS)",
+      "institution": "National University of Singapore (NUS), Yong Loo Lin School of Medicine",
       "location": "Singapore",
       "url": "https://www.nus.edu.sg/",
       "area": "Precision Health and Medicine",
-      "studyType": "Master of Science",
+      "studyType": "Master of Science (PRECISE Scholarship)",
       "startDate": "2024-01-15",
       "endDate": "2026-01-31",
       "score": "4.6/5.0",
-      "courses": ["AI & Machine Learning", "Applied Statistics", "High-Performance Computing", "Human Genomics", "Proteomics and Metabolomics", "Precision Biomarker", "Precision Diagnosis"]
+      "courses": [
+        "AI & Machine Learning",
+        "Applied Statistics",
+        "High-Performance Computing",
+        "Human Genomics",
+        "Proteomics and Metabolomics",
+        "Precision Biomarker",
+        "Precision Diagnosis"
+      ]
     },
     {
       "institution": "Nanchang Hangkong University (NCHU)",
@@ -98,7 +106,150 @@
       "startDate": "2019-09-01",
       "endDate": "2023-07-01",
       "score": "84.481/100 (3.45/4.0)",
-      "courses": ["Biomedical Digital Signal Processing", "Medical Ultrasound", "Medical Electronics", "Foundation of Medical Software", "Medical Imaging Technology", "Principle of Medical Instrumentation Design"]
+      "courses": [
+        "Biomedical Digital Signal Processing",
+        "Medical Ultrasound",
+        "Medical Electronics",
+        "Foundation of Medical Software",
+        "Medical Imaging Technology",
+        "Principle of Medical Instrumentation Design"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "Can Passive Sensing Match Personality Questionnaires for Predicting Mental Health Symptoms? A Between-Person Comparison in University Students",
+      "publisher": "IEEE Journal of Biomedical and Health Informatics (JBHI) — Under review",
+      "releaseDate": "2026-04-23",
+      "url": "/projects/sensing-vs-questionnaires-analysis/",
+      "summary": "Yanuo Zhou (first & co-corresponding author), Cyrus Su Hui Ho (co-corresponding author). Between-person benchmark across NetHealth, GLOBEM, and StudentLife."
+    },
+    {
+      "name": "Wearable Tesla Valve-Based Sweat Collection Device for Sweat Colorimetric Analysis",
+      "publisher": "Talanta, Vol. 240",
+      "releaseDate": "2022-04-01",
+      "url": "https://doi.org/10.1016/j.talanta.2022.123208",
+      "summary": "H. H. Shi, Y. Cao, Y. N. Zeng, Y. N. Zhou, et al. Peer-reviewed journal publication on wearable microfluidic sweat collection and colorimetric sensing."
+    },
+    {
+      "name": "Development and Application of Microfluidic Concentration Gradient Chip",
+      "publisher": "Chinese Journal of Medical Physics",
+      "releaseDate": "2021-01-01",
+      "summary": "Huanhuan Shi, Yu Cao, Yanuo Zhou, et al. Microfluidic chip design using Dean vortex secondary flow mixing for drug susceptibility testing."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Cui (formerly LitScribe) — Evidence-Grounded Literature Review & Research-Judgment Tool",
+      "summary": "Open-source research tool shifting from automated literature synthesis (LitScribe v4) to user-owned claim adjudication against immutable LLM challenge rounds (Cui).",
+      "highlights": [
+        "LitScribe v4 (Jan–Jun 2026): 9-stage deterministic pipeline over six academic databases (OpenAlex, Europe PMC, PubMed, Semantic Scholar, arXiv, CrossRef) with reviewer–synthesizer debate and LLM-checked citation support (62–100% across 5 benchmark queries)",
+        "Cui (Jun 2026–present): redesigned around user-written claims, immutable LLM challenge rounds, structured evidence states (supports / contradicts / silent / cannot-assess), and human adjudication",
+        "Event-sourced architecture built with FastAPI, Postgres, and React/TypeScript"
+      ],
+      "startDate": "2026-01-01",
+      "endDate": "present",
+      "url": "/projects/litscribe/"
+    },
+    {
+      "name": "Passive Sensing vs. Personality Questionnaires for Mental Health Prediction",
+      "summary": "Between-person benchmark across two primary U.S. university cohorts (NetHealth, matched N = 363–365; GLOBEM, matched N = 588–594) plus a pilot (StudentLife, N = 27). Manuscript under review at IEEE JBHI.",
+      "highlights": [
+        "Nested Ridge pipeline (5x5 repeated CV with fold-internal PCA and regularization) across 11 primary outcomes (10 mental-health outcomes + registrar GPA)",
+        "Personality outperformed level-based sensing on all 10 primary mental-health outcomes (R² = .07–.54 vs. ≤ .01); neither predicted GPA out-of-fold; adding level-based sensing gave no reliable CV gain (ΔR² = −.013 to +.010, all p > .06)",
+        "Symptom-cutoff classification (5 cutoffs, unified logistic regression, 2,000 stratified bootstraps): personality mean AUC = .74 vs. sensing .56 (0/5 DeLong gains)",
+        "9 nested sensitivity checks: tuned nonlinear models (RF/SVR/GBM) and masked daily deep sequence models (1D-CNN, frozen MOMENT) did not recover signal; night-to-night sleep dispersion recovered modest depression variance in GLOBEM (R² = .06) without replicating in NetHealth"
+      ],
+      "startDate": "2025-11-01",
+      "endDate": "present",
+      "url": "/projects/sensing-vs-questionnaires-analysis/"
+    },
+    {
+      "name": "Multi-Omics Integration with Autoencoders and Graph Neural Networks",
+      "summary": "Open-source framework ranking candidate biosynthetic-pathway genes from paired transcriptome and metabolome data under an extreme ~6.6K:1 feature-to-sample ratio.",
+      "highlights": [
+        "Dual autoencoders compress ~132.6K genes and ~7K metabolites across 21 samples into 64-dim latents feeding a sample-level Graph Attention Network (GAT)",
+        "Ranks candidate genes via a configurable multi-evidence score combining target-metabolite correlation, autoencoder/GNN importance, and gene-family evidence",
+        "Configuration-driven pipeline with CPU, CUDA, and Apple Silicon MPS support"
+      ],
+      "startDate": "2025-12-01",
+      "endDate": "2026-02-01",
+      "url": "/projects/omics-ae-gnn/"
+    },
+    {
+      "name": "PrimeKG GNN Drug–Target Link Prediction",
+      "summary": "Reproducible benchmark of five GNN encoders (GAT, RGCN, GIN, GraphSAGE, GCN) and an MLP baseline for drug–gene link prediction on a 30,926-node PrimeKG subgraph (854,278 edges).",
+      "highlights": [
+        "Identified reverse-edge split leakage (71.5% of test edges had their reverse edge in training), rebuilt an undirected-edge-aware 70/15/15 split over 25,468 unique drug–gene edges, and dropped inflated Phase-1 numbers",
+        "Adopted a standard degree-matched hard-negative protocol (50 unconnected same-type negatives per positive, 51-way filtered ranking with pessimistic tie-breaking)",
+        "Documented remaining transductive message-passing limitation transparently alongside exploratory embedding-similarity case studies"
+      ],
+      "startDate": "2025-10-25",
+      "endDate": "2026-02-01",
+      "url": "/projects/primekg-rgcn/"
+    },
+    {
+      "name": "AI-Driven Light Exposure Classification (MSc Capstone)",
+      "summary": "Configuration-driven MLP pipeline classifying hourly light exposure (natural vs. artificial) from wearable spectroradiometer data (26 participants, 7-day public dataset).",
+      "highlights": [
+        "Participant-wise 80/20 train/test split and participant-wise 5-fold CV over a 288-configuration grid",
+        "Reached a best held-out AUC of 0.938 (accuracy 88.1%; median AUC ≈ 0.88 across 288 configurations); time of day dominated feature importance and spectral α-opic features did not beat raw sensor channels"
+      ],
+      "startDate": "2024-08-01",
+      "endDate": "2025-10-01",
+      "url": "/projects/light-exposure-ml/"
+    },
+    {
+      "name": "ML Screening of Inflammation-Gene Expression in Depression",
+      "summary": "NUS MSc course project comparing ten ML models on inflammation-gene expression (RNA-seq) for suicide-risk stratification, finding models did not generalize to an independent test set.",
+      "highlights": [
+        "Compared 10 classical ML models with patient-level splits and independent test-set evaluation (training CV ≈ 0.77 vs. test-set AUC 0.44–0.61)",
+        "Documented negative generalization results transparently rather than overfitting to training metrics"
+      ],
+      "startDate": "2024-08-01",
+      "endDate": "2024-12-01",
+      "url": "/projects/biomarker-depression/"
+    },
+    {
+      "name": "Android Sleep Quality Monitoring System (BEng Thesis)",
+      "summary": "Kotlin-based Android app estimating sleep quality from built-in phone sensors (accelerometer, light, microphone), reaching ~80% of commercial-wearable monitoring level in a 20-volunteer study.",
+      "highlights": [
+        "Built end-to-end Android sensor acquisition, signal processing, and sleep-quality classification without external wearables"
+      ],
+      "startDate": "2022-09-01",
+      "endDate": "2023-06-01",
+      "url": "/projects/sleep-monitoring/"
+    },
+    {
+      "name": "Wearable Optical Sweat Analytics",
+      "summary": "National Innovation Project developing Tesla-valve microfluidic cartridges and RGB colorimetry for non-invasive sweat biomarker monitoring (>320 samples).",
+      "highlights": [
+        "Co-authored Talanta (2022) paper and won 3rd Prize at the 10th National Student Optoelectronic Design Competition (2022)"
+      ],
+      "startDate": "2020-09-01",
+      "endDate": "2022-07-01",
+      "url": "/projects/sweat-analytics/"
+    },
+    {
+      "name": "Bedside-Monitor Signal Viewer",
+      "summary": "Course project — Python/PySide6 + QML desktop viewer decoding a bedside-monitor packet protocol to plot ECG, respiration, temperature, SpO2, and blood pressure in real time.",
+      "highlights": [
+        "Packet-protocol decoding with PySide6, QML, and QtCharts real-time waveform display"
+      ],
+      "startDate": "2022-02-01",
+      "endDate": "2022-07-01",
+      "url": "/projects/ecg-eeg-system/"
+    },
+    {
+      "name": "Fluorescence-Based Fire Safety Monitoring & Microfluidic Chip",
+      "summary": "Undergraduate instrumentation and microfluidics projects spanning distributed optical-fiber temperature/humidity fire detection and Dean-vortex concentration gradient chips.",
+      "highlights": [
+        "2nd Prize at 8th National Student Optoelectronic Design Competition (2020) and Silver Award at 12th Challenge Cup Jiangxi Competition (2020)",
+        "Co-authored Chinese Journal of Medical Physics (2021) paper on Dean-vortex microfluidic mixing"
+      ],
+      "startDate": "2019-10-01",
+      "endDate": "2021-12-01",
+      "url": "/projects/tunnel-monitoring/"
     }
   ],
   "awards": [
@@ -106,169 +257,100 @@
       "title": "Precision Health & Medicine Scholarship (PRECISE, Singapore)",
       "date": "2023-10-01",
       "awarder": "National University of Singapore",
-      "summary": "Competitive scholarship for MSc program in Precision Health and Medicine"
+      "summary": "Competitive scholarship for the NUS MSc in Precision Health and Medicine"
     },
     {
       "title": "Third Prize, 10th National Student Optoelectronic Design Competition",
       "date": "2022-08-01",
       "awarder": "China National Student Optoelectronic Design Competition",
-      "summary": "Awarded for Wearable Optical Sweat Analytics project"
+      "summary": "Awarded for Wearable Optical Sweat Analytics"
     },
     {
-      "title": "Second Prize, 8th National Student Optoelectronic Design Competition",
-      "date": "2020-08-01",
-      "awarder": "China National Student Optoelectronic Design Competition",
-      "summary": "Awarded for Intelligent Tunnel Multi-Parameter Monitoring System project"
+      "title": "Grand Prize, MedicalSystem Biotechnology Co., Ltd. Scholarship",
+      "date": "2020-10-01",
+      "awarder": "MedicalSystem Biotechnology Co., Ltd.",
+      "summary": "Industry-sponsored undergraduate scholarship"
     },
     {
       "title": "Silver Award, 12th \"Challenge Cup\" Jiangxi Student Entrepreneurship Competition",
       "date": "2020-09-01",
       "awarder": "Jiangxi Provincial Education Department",
-      "summary": "Awarded for Tunnel Monitoring project"
-    }
-  ],
-  "certificates": [],
-  "publications": [
-    {
-      "name": "Wearable tesla valve-based sweat collection device for sweat colorimetric analysis",
-      "publisher": "Talanta",
-      "releaseDate": "2022-01-01",
-      "summary": "Huanhuan Shi, Yu Cao, Yining Zeng, Yanuo Zhou, et al. Peer-reviewed, high-impact journal publication on wearable sweat analytics technology."
+      "summary": "Awarded for Fluorescence-Based Fire Safety Monitoring System"
     },
     {
-      "name": "Development and Application of Microfluidic Concentration Gradient Chip",
-      "publisher": "Chinese Journal of Medical Physics",
-      "releaseDate": "2021-01-01",
-      "summary": "Shi, H., Cao, Y., Zhou, Y., et al. Publication on microfluidic device development for drug susceptibility analysis."
+      "title": "Second Prize, 8th National Student Optoelectronic Design Competition",
+      "date": "2020-08-01",
+      "awarder": "China National Student Optoelectronic Design Competition",
+      "summary": "Awarded for Fluorescence-Based Fire Safety Monitoring System"
     }
   ],
   "skills": [
     {
-      "name": "Machine Learning & Data Science",
-      "level": "Expert",
+      "name": "LLM & Multi-Agent Systems",
+      "icon": "fa-solid fa-robot",
+      "keywords": [
+        "OpenAI-compatible APIs (DeepSeek, GLM, Qwen via vLLM) & Anthropic",
+        "LangGraph & DeepAgents orchestration",
+        "Item-level evaluation audits against gold standards",
+        "LLM-judge panel evaluation & deterministic provenance release gates",
+        "Retrieval pipelines & citation traceability",
+        "FastAPI, Langfuse, Postgres",
+        "Open-source: Maintainer of TayaIntelligence/skills; Contributor to qiushi-skill"
+      ]
+    },
+    {
+      "name": "Machine Learning & Evaluation",
       "icon": "fa-solid fa-brain",
       "keywords": [
         "Python (pandas, scikit-learn, PyTorch, PyTorch Geometric)",
-        "R, MATLAB",
-        "Classical ML: SVM, XGBoost, Logistic Regression, Random Forest",
-        "Deep learning: CNN (U-Net), Large-scale Autoencoders (545M params), GNN (RGCN, bipartite GNN), VAE, Transformers",
-        "Knowledge graphs, drug-disease link prediction",
-        "Participant-wise 5-fold CV, stratified CV, Bayesian optimization",
-        "Imbalanced learning: SMOTE-Tomek, balanced class weights",
-        "Evaluation: ROC-AUC, Hits@K, MRR, F1, precision/recall, Spearman correlation",
-        "Model interpretability, feature importance, embedding analysis (t-SNE, UMAP)",
-        "GPU acceleration: NVIDIA CUDA, Apple Silicon MPS"
+        "Ridge, Elastic Net, Random Forest, SVR, Gradient Boosting, Logistic Regression",
+        "MLP, 1D-CNN, Autoencoders, Graph Neural Networks (GAT, RGCN, GIN, GraphSAGE, GCN)",
+        "Leakage-aware & participant-wise cross-validation",
+        "Nadeau–Bengio corrected tests, permutation nulls, bootstrap CIs, DeLong tests, BH-FDR",
+        "Hard-negative ranking metrics (Hits@K, MRR)",
+        "NVIDIA CUDA & Apple Silicon MPS"
       ]
     },
     {
-      "name": "Bioinformatics & Omics",
-      "level": "Advanced",
-      "icon": "fa-solid fa-dna",
-      "keywords": [
-        "Multi-omics integration: transcriptomics + metabolomics (132K genes × 7K metabolites)",
-        "Ultra-high-dimensional data: 6,619:1 feature-to-sample ratio handling",
-        "Large-scale autoencoders: dual-modality architecture (545M + 30.8M params)",
-        "Nonlinear dimensionality reduction & latent space analysis",
-        "Gene-metabolite association discovery (Spearman + FDR correction)",
-        "RNA-seq analysis (GEO cohorts, differential expression)",
-        "Cross-cohort validation for biomarker discovery",
-        "KEGG pathway enrichment & biological validation",
-        "Knowledge graphs (PrimeKG): 30K+ nodes, 849K+ edges",
-        "Drug repurposing & therapeutic indication prediction",
-        "Privacy-preserving collaborative research & data anonymization"
-      ]
-    },
-    {
-      "name": "Data Quality & Responsible AI",
-      "level": "Advanced",
+      "name": "Evaluation & Responsible AI",
       "icon": "fa-solid fa-shield-halved",
       "keywords": [
-        "Label leakage detection & correction in behavioral ML datasets",
-        "Ground truth validation & label quality assessment",
-        "Transparent limitation reporting (clinical readiness)",
-        "Negative evidence documentation (PCA, SMOTE failures)",
-        "Model bias detection & fairness evaluation",
-        "Reproducible validation protocols",
-        "Ethical AI practices & scientific integrity",
-        "Study protocol design & data collection SOPs"
+        "Falsification-oriented validation protocols",
+        "Positive-control & confound/batch-effect auditing",
+        "Pre-specified, label-blind quality control",
+        "Decision-threshold evaluation (sensitivity, specificity, PPV/NPV)",
+        "Upstream-first multi-stage pipeline auditing",
+        "Transparent negative-result & limitation reporting"
       ]
     },
     {
-      "name": "Feature Engineering & Wearable Pipelines",
-      "level": "Advanced",
-      "icon": "fa-solid fa-sliders",
+      "name": "Bioinformatics & Multi-Omics",
+      "icon": "fa-solid fa-dna",
       "keywords": [
-        "α-opic/SPD spectral conversion",
-        "L2/log normalization, hour-medoid aggregation",
-        "Cyclic time features (circadian analysis)",
-        "Behavioral features: GPS, app usage, communication patterns",
-        "Digital phenotyping from passive smartphone sensors",
-        "Config-driven pipelines with parameter sweeps",
-        "Audit-ready workflows with environment hashes",
-        "Multi-sensor fusion & signal synchronization"
+        "Transcriptome–metabolome integration (132K genes x 7K metabolites)",
+        "Biomedical knowledge graphs (PrimeKG) & drug–target link prediction",
+        "RNA-seq count matrices (GEO cohorts) & KEGG pathway enrichment",
+        "Multi-evidence candidate gene ranking"
+      ]
+    },
+    {
+      "name": "Wearable Sensing & Clinical Operations",
+      "icon": "fa-solid fa-wave-square",
+      "keywords": [
+        "Smartphone & wearable behavioral sensing (Fitbit, ActLumus)",
+        "α-opic / spectral light feature engineering",
+        "Participant recruitment, onboarding & wearable deployment",
+        "Clinical-study data quality control & log-consistency checks",
+        "Microfluidics, RGB colorimetry, Android (Kotlin), PySide6/QML"
       ]
     },
     {
       "name": "Reproducibility & Tooling",
-      "level": "Expert",
       "icon": "fa-solid fa-code-branch",
       "keywords": [
-        "Git version control & collaborative workflows",
-        "Jupyter notebooks for literate programming",
-        "Docker containers for environment reproducibility",
-        "Config-driven experiments (YAML, JSON)",
-        "Seeded reproducible runs with deterministic pipelines",
-        "Performance optimization: embedding caching, vectorization",
-        "HPC & Nextflow workflows (extending to cloud)",
-        "AWS/Cloud computing (learning)"
-      ]
-    },
-    {
-      "name": "LLM & Multi-Agent Systems",
-      "level": "Advanced",
-      "icon": "fa-solid fa-robot",
-      "keywords": [
-        "LangGraph & DeepAgents orchestration, state management",
-        "FastMCP 2.0 (Model Context Protocol)",
-        "Multi-agent architectures & agent debate",
-        "Cheat-free LLM evaluation design (k-vote semantic judgment)",
-        "Multi-stage pipeline error-propagation auditing",
-        "Lens-diverse LLM-as-judge QC architecture design",
-        "Hybrid local/cloud LLM: Qwen 3 (MLX), DeepSeek, Claude",
-        "Apple Silicon MLX optimization",
-        "Prompt engineering & chain-of-thought",
-        "Hallucination mitigation & citation traceability",
-        "RAG (Retrieval-Augmented Generation) pipelines",
-        "Vector search integration (semantic retrieval)",
-        "Open-source: maintainer, TayaIntelligence/skills; contributor, qiushi-skill (3,300+ stars)"
-      ]
-    },
-    {
-      "name": "Biomedical Signal Processing & Embedded Systems",
-      "level": "Advanced",
-      "icon": "fa-solid fa-wave-square",
-      "keywords": [
-        "Wavelet/FFT filtering for ECG/EEG signals",
-        "Real-time signal processing (<50ms latency)",
-        "U-Net segmentation for medical images",
-        "STM32 microcontrollers & embedded firmware",
-        "Android development (Kotlin) for health apps",
-        "Sensor integration: ECG/EEG/SpO2/temperature acquisition",
-        "Anomaly detection & signal quality assessment",
-        "Data augmentation & preprocessing pipelines",
-        "IoT applications & wireless sensor networks"
-      ]
-    },
-    {
-      "name": "Microfluidics & Prototyping",
-      "level": "Intermediate",
-      "icon": "fa-solid fa-flask",
-      "keywords": [
-        "Microfluidic device design (Tesla valve, Dean vortex)",
-        "RGB colorimetry for biomarker detection",
-        "Sweat collection & concentration gradient chips",
-        "PCB layout, validation & rapid prototyping",
-        "Optical sensing & fluorescence-based detection"
+        "Git, Docker, HPC, Nextflow",
+        "Configuration-driven, seeded experiments",
+        "Automated test suites & audit-ready artifacts"
       ]
     }
   ],
@@ -289,322 +371,29 @@
       "name": "Trustworthy AI & LLM Evaluation",
       "icon": "fa-solid fa-robot",
       "keywords": [
-        "Cheat-free evaluation design",
-        "LLM-as-judge architectures",
-        "Multi-agent QC systems",
-        "Regulatory document AI",
-        "Hallucination & faithfulness auditing",
-        "Pipeline error-propagation analysis"
+        "Evaluation & audit methodology for high-stakes LLM systems",
+        "Faithfulness & no-fabrication verification for regulatory and medical AI",
+        "Empirical calibration of LLM judges & deterministic release gates"
       ]
     },
     {
-      "name": "AI for Health (AI4Health)",
+      "name": "AI for Health & Digital Phenotyping",
       "icon": "fa-solid fa-heartbeat",
       "keywords": [
-        "Digital phenotyping",
-        "Precision medicine",
-        "Healthcare ML applications",
-        "Biomarker discovery",
-        "Wearable health monitoring",
-        "Behavioral pattern recognition"
+        "Clinical prediction-model validation & clinical utility",
+        "Passive smartphone & wearable sensing for mental health",
+        "Circadian health & sleep variability"
       ]
     },
     {
-      "name": "AI-Driven Drug Discovery (AIDD)",
-      "icon": "fa-solid fa-flask",
-      "keywords": [
-        "Graph neural networks",
-        "Drug-disease link prediction",
-        "Drug repurposing",
-        "Biomedical knowledge graphs",
-        "Molecular interactions",
-        "Computational drug design"
-      ]
-    },
-    {
-      "name": "Digital Phenotyping & Wearable Sensing",
-      "icon": "fa-solid fa-mobile-screen-button",
-      "keywords": [
-        "Continuous health monitoring",
-        "Circadian rhythm analysis",
-        "Wearable biosensors",
-        "Multi-sensor fusion",
-        "Real-time physiological signals",
-        "Light exposure classification"
-      ]
-    },
-    {
-      "name": "Bioinformatics & Omics Analysis",
+      "name": "Bioinformatics & Graph Learning",
       "icon": "fa-solid fa-dna",
       "keywords": [
-        "RNA-seq biomarker discovery",
-        "Pathway enrichment",
-        "Cross-cohort validation",
-        "NGS pipelines",
-        "Precision health genomics",
-        "Clinical relevance analysis"
-      ]
-    },
-    {
-      "name": "Biomedical Signal Processing",
-      "icon": "fa-solid fa-wave-square",
-      "keywords": [
-        "ECG/EEG analysis",
-        "Embedded systems",
-        "Sensor fusion",
-        "Real-time processing",
-        "Physiological monitoring",
-        "Time-series analysis"
-      ]
-    },
-    {
-      "name": "Wearable Non-Invasive Diagnosis & Therapeutics",
-      "icon": "fa-solid fa-stethoscope",
-      "keywords": [
-        "Microfluidic devices",
-        "Point-of-care diagnostics",
-        "Non-invasive biosensors",
-        "Colorimetric detection",
-        "Real-time biomarker analysis",
-        "Wearable health tech"
+        "Multi-omics integration (transcriptomics + metabolomics)",
+        "Graph neural networks & biomedical knowledge graphs",
+        "Drug discovery & target prioritization"
       ]
     }
   ],
-  "references": [
-    {
-        "name": "Prof Dr Manuel Spitschan",
-        "reference": "Former TUM-CREATE supervisor. Guided wearable spectral data analysis and circadian health research."
-    },
-    {
-        "name": "A/Prof Caroline Lee",
-        "reference": "NUS course supervisor. Supervised RNA-seq biomarker discovery for psychiatric applications."
-    },
-    {
-        "name": "Asst Prof Cyrus Ho Su Hui",
-        "reference": "NUS Department of Psychological Medicine (Yong Loo Lin School of Medicine); Assistant Dean (Student Life and Wellbeing), NUS Graduate School; Senior Consultant Psychiatrist at NUH; Clarivate Highly Cited Researcher (2021-2023). Supervising the three-study head-to-head comparison of passive sensing vs. personality questionnaires for mental health prediction (manuscript under review at IEEE JBHI)."
-    },
-    {
-        "name": "A/Prof Shi Huanhuan",
-        "reference": "Undergraduate research supervisor. Co-authored Talanta Q1 paper on sweat analytics; supervised National Innovation Project."
-    },
-    {
-        "name": "Prof Jiang Shaofeng",
-        "reference": "Undergraduate mentor. Observed academic growth over 4 years; endorsed for PhD in biomedical engineering."
-    },
-    {
-        "name": "Prof Zhang Weiwei",
-        "reference": "Undergraduate research supervisor. Led Intelligent Tunnel Monitoring and Wearable Cortisol Detection projects."
-    }
-  ],
-  "projects": [
-    {
-      "name": "LitScribe - AI Literature Review with Citation Grounding & Contradiction Detection",
-      "summary": "DeepAgents supervisor + 11-step deterministic pipeline producing verified, contradiction-aware literature reviews in ~2 minutes. Citation grounding 83-100%; arXiv preprint drafted.",
-      "highlights": [
-        "DeepAgents supervisor (7 tools) routing natural-language requests to an 11-step deterministic pipeline",
-        "Three novel contributions: contradiction-aware synthesis, metacognitive quality loop, search-augmented refinement",
-        "Multi-agent debate (reviewer ↔ synthesizer, 2 rounds) plus per-claim citation grounding against source PDFs",
-        "6-database parallel search (OpenAlex, Semantic Scholar, CrossRef, Europe PMC, PubMed, arXiv) + Unpaywall OA enrichment",
-        "Benchmark across 5 domains: scores 0.55-0.82, 83-100% grounding, ~2 min/review",
-        "CLI (12 commands), FastAPI Web UI with 16 SSE-streaming endpoints, cross-lingual (EN/ZH), local paper modes (draft/outline/augment)"
-      ],
-      "startDate": "2026-01-01",
-      "endDate": "present",
-      "url": "https://arnold117.github.io/projects/litscribe/"
-    },
-    {
-      "name": "Multi-Omics Integration with Autoencoders and Graph Neural Networks (ONGOING)",
-      "summary": "Multi-evidence framework for biosynthetic pathway gene discovery. Triangulates AE feature importance, GAT validation, and sequence homology into unified gene ranking across 132K genes × 7K metabolites.",
-      "highlights": [
-        "5-stage pipeline: Data Prep → AE Training → Visualization → Feature Importance → Multi-Evidence Ranking",
-        "Dual autoencoders: Gene AE (545M params, 132K→64) + Metabolite AE (30.8M params, 7K→64)",
-        "GAT validates biological signal: classification accuracy confirms AE importance scores are meaningful",
-        "Multi-evidence ranking: 0.4 correlation + 0.3 AE importance + 0.2 GNN importance + 0.1 BLAST bonus",
-        "Gene family batch processing with BLAST/HMM integration and configurable YAML weights",
-        "Hardware abstraction: MPS (Apple Silicon) / CUDA / CPU with checkpoint system"
-      ],
-      "startDate": "2025-12-01",
-      "endDate": "present",
-      "url": "https://arnold117.github.io/projects/omics-ae-gnn/"
-    },
-    {
-      "name": "Passive Sensing vs. Personality Questionnaires for Mental Health Prediction (UNDER REVIEW)",
-      "summary": "Three-study head-to-head comparison (N=1,559, 3 universities, 15 outcomes) showing personality questionnaires win 14/15 outcomes vs. weeks of continuous passive sensing. Manuscript under review at IEEE JBHI.",
-      "highlights": [
-        "3 datasets unified: StudentLife (Dartmouth, N=28), NetHealth (Notre Dame, N=722), GLOBEM (UW, N=809)",
-        "Headline result: 2 BFI items (10 sec) outperform 28 sensing features (weeks); personality R²=0.126 vs. sensing R²=-0.153",
-        "Deep learning baselines confirm signal-not-model: 1D-CNN R²=-0.03 to -0.10; MOMENT foundation model R²=-1.0 to -1.7",
-        "Reframed sensing as idiographic (17% of individuals R²>0.3) not nomothetic; 8 conditions where sensing adds value identified",
-        "44 robustness analyses (FDR-corrected): reliability ICC=0.73-0.98, dose-response, prospective change, residualized prediction, cross-study transfer",
-        "Manuscript submitted to IEEE Journal of Biomedical and Health Informatics (JBHI); currently under review",
-        "Supervisor: Asst Prof Cyrus Ho Su Hui (NUS Dept of Psychological Medicine; NUH Senior Consultant Psychiatrist)"
-      ],
-      "startDate": "2025-11-01",
-      "endDate": "present",
-      "url": "https://arnold117.github.io/projects/sensing-vs-questionnaires-analysis/"
-    },
-    {
-      "name": "PrimeKG GNN Drug-Disease Link Prediction",
-      "summary": "Multi-architecture GNN benchmark (6 models) for drug repurposing on PrimeKG. V2.0 with data leakage fix (71.5%→0%) and strict hard-negative evaluation. GAT best at 0.9866 AUC-ROC.",
-      "highlights": [
-        "6-model comparison: GAT (best), RGCN, GIN, GraphSAGE, GCN, MLP on 30,926-node PrimeKG graph",
-        "GAT: 0.9866 AUC-ROC, 0.7955 AP, 0.9831 Hits@10, 0.9031 MRR (strict eval, 50 hard negatives)",
-        "V2.0: Data leakage fix via undirected-edge-aware splitting (71.5% → 0% leakage)",
-        "Key finding: Attention mechanisms outperform explicit relation-type modeling (GAT > RGCN)",
-        "Advanced analyses: path-based explanations, case studies, embedding viz, biological validation",
-        "Modular encoder registry with CUDA/MPS/CPU auto-detection"
-      ],
-      "startDate": "2025-10-25",
-      "url": "https://arnold117.github.io/projects/primekg-rgcn/"
-    },
-    {
-      "name": "AI-Driven Light Exposure Classification",
-      "summary": "ML framework for circadian health phenotyping from wearable sensors. MSc Capstone project achieving 88.1% accuracy (AUC 0.938) in distinguishing natural from artificial light.",
-      "highlights": [
-        "88.1% accuracy (AUC 0.938) for natural vs. artificial light classification",
-        "288-configuration grid search with participant-wise generalization",
-        "Spectral shape prioritization over absolute intensity",
-        "L2 normalization with hour-medoid aggregation",
-        "Reproducible pipeline with fixed seeds and environment hashes",
-        "Transparent negative evidence reporting (PCA, SMOTE-Tomek limitations)"
-      ],
-      "startDate": "2024-08-01",
-      "endDate": "2025-10-01",
-      "url": "https://arnold117.github.io/projects/light-exposure-ml/"
-    },
-    {
-      "name": "Machine Learning Biomarkers for Suicide Risk Assessment in Depression",
-      "summary": "Course-based research identifying psychiatric biomarkers (NR3C1a, HSPA1B) from RNA-seq with cross-cohort validation and imbalanced learning.",
-      "highlights": [
-        "NR3C1a, HSPA1B as top biomarkers for suicide risk in depression",
-        "Cross-cohort validation (primary + 3 external cohorts)",
-        "Imbalanced learning with SMOTE-Tomek",
-        "KEGG pathway enrichment analysis",
-        "4-class to binary mapping for clinical relevance",
-        "Reproducible ML workflow with audit-ready artifacts"
-      ],
-      "startDate": "2024-08-01",
-      "endDate": "2024-12-01",
-      "url": "https://arnold117.github.io/projects/biomarker-depression/"
-    },
-    {
-      "name": "Wearable Optical Sweat Analytics",
-      "summary": "Microfluidics and RGB colorimetry for biomarker detection. National innovation project with Talanta publication and competition awards.",
-      "highlights": [
-        "3rd Prize (10th National Student Optoelectronic Design Competition, 2022)",
-        "Talanta Q1 journal publication (2022, co-author)",
-        "Tesla valve-based sweat collection optimization",
-        "RGB colorimetry signal processing",
-        "NCHU 'Three Small Projects' award",
-        "Funded by Outstanding Young Scientist Project (20192BCB23011)"
-      ],
-      "startDate": "2020-09-01",
-      "endDate": "2022-07-01",
-      "url": "https://arnold117.github.io/projects/sweat-analytics/"
-    },
-    {
-      "name": "Android Sleep Quality Monitoring System",
-      "summary": "BEng thesis achieving 80% accurate sleep quality monitoring using phone sensors with volunteer validation. No external devices required.",
-      "highlights": [
-        "80% sleep quality classification accuracy",
-        "Kotlin-based Android implementation",
-        "3-axis accelerometer, illumination, microphone sensor fusion",
-        "Volunteer cohort validation",
-        "Minimal resource consumption",
-        "Comparable performance to commercial wearables"
-      ],
-      "startDate": "2022-09-01",
-      "endDate": "2023-06-01",
-      "url": "https://arnold117.github.io/projects/sleep-monitoring/"
-    },
-    {
-      "name": "Multi-Parameter Physiological Monitoring System",
-      "summary": "Real-time monitoring of ECG, SpO2, respiration, temperature, and blood pressure with Qt/QML desktop and web interfaces.",
-      "highlights": [
-        "5-parameter monitoring (ECG, SpO2, respiration, temperature, BP)",
-        "STM32 hardware acquisition",
-        "Real-time signal conditioning and filtering",
-        "Qt/QML + HTML/JavaScript dashboards",
-        "Sub-50ms latency",
-        "Cross-platform deployment"
-      ],
-      "startDate": "2022-02-01",
-      "endDate": "2022-07-01",
-      "url": "https://arnold117.github.io/projects/ecg-eeg-system/"
-    },
-    {
-      "name": "U-Net for Skin Lesion Segmentation",
-      "summary": "Complete implementation with LabelMe annotation, model training, validation, and PyQt5 GUI for dermatological image analysis.",
-      "highlights": [
-        "U-Net architecture implementation",
-        "LabelMe manual annotation workflow",
-        "Class-specific IoU breakdown",
-        "Data augmentation for limited datasets",
-        "PyQt5 GUI for inference",
-        "Medical imaging preprocessing pipeline"
-      ],
-      "startDate": "2021-02-01",
-      "endDate": "2021-06-01",
-      "url": "https://arnold117.github.io/projects/dermatology-segmentation/"
-    },
-    {
-      "name": "Fluorescence-Based Fire Safety Monitoring System",
-      "summary": "Smart monitoring system using fluorescence sensing for temperature, humidity, and fire detection in buildings and tunnels.",
-      "highlights": [
-        "Silver Award (12th 'Challenge Cup' Jiangxi Student Entrepreneurship, 2020)",
-        "2nd Prize (8th National Student Optoelectronic Design Competition, 2020)",
-        "6 patents filed and published",
-        "Distributed optical fiber network integration",
-        "Multi-parameter sensing (temperature, humidity, trend analysis)",
-        "Electromagnetic interference immunity"
-      ],
-      "startDate": "2019-10-01",
-      "endDate": "2020-09-01",
-      "url": "https://arnold117.github.io/projects/tunnel-monitoring/"
-    },
-    {
-      "name": "Microfluidic Concentration Gradient Chip for Drug Susceptibility",
-      "summary": "Dean vortex secondary flow mixing for high-throughput biochemical applications. 2 patents and journal publication.",
-      "highlights": [
-        "1 invention patent + 1 utility model patent",
-        "Published in Chinese Journal of Medical Physics (2021)",
-        "Dean vortex secondary flow optimization",
-        "Gradient-based drug susceptibility testing",
-        "High-throughput biochemical analysis",
-        "Funded by PhD Research Startup Fund (EA202008205)"
-      ],
-      "startDate": "2019-12-01",
-      "endDate": "2021-12-01",
-      "url": "https://arnold117.github.io/projects/microfluidic-chip/"
-    },
-    {
-      "name": "Thermal Cycling Device for Fluorescence Quantitative PCR",
-      "summary": "Research project on thermal cycling system design for qPCR instrumentation with precision temperature control.",
-      "highlights": [
-        "Successful Participant (2021 National Undergraduate BME Innovation Design Competition)",
-        "Thermal control optimization",
-        "PCR instrumentation design",
-        "Precision temperature management",
-        "System integration and testing"
-      ],
-      "startDate": "2021-02-01",
-      "endDate": "2021-06-01",
-      "url": "https://arnold117.github.io/projects/qpcr-device/"
-    },
-    {
-      "name": "Quantitative Investment Strategies in Cryptocurrency Markets",
-      "summary": "Research on profitability of different investment strategies in cryptocurrency trading with backtesting and risk analysis.",
-      "highlights": [
-        "4 quantitative strategies implemented and compared",
-        "Backtesting framework development",
-        "Risk-return optimization analysis",
-        "Market dynamics understanding",
-        "Strategy adaptation importance demonstrated",
-        "Portfolio performance evaluation"
-      ],
-      "startDate": "2022-09-01",
-      "endDate": "2022-12-01",
-      "url": "https://arnold117.github.io/projects/crypto-trading/"
-    }
-  ]
+  "references": []
 }

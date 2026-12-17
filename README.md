@@ -1,8 +1,8 @@
 # Yanuo (Arnold) Zhou's Academic Website
 
-[![Deployment Status](https://github.com/arnold117/arnold117.github.io/workflows/deploy/badge.svg)](https://github.com/arnold117/arnold117.github.io/actions)
+[![Deployment Status](https://github.com/arnold117/arnold117.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/arnold117/arnold117.github.io/actions/workflows/deploy.yml)
 
-Personal academic website of Yanuo (Arnold) Zhou (周亚诺), showcasing research in ML for Digital Phenotyping, Wearable Sensing, and Light & Health.
+Personal academic website of Yanuo (Arnold) Zhou (周亚诺), showcasing research in AI for Health & Biomedicine, LLM Evaluation, Digital Phenotyping, and Precision Medicine.
 
 🌐 **Live Site**: [https://arnold117.github.io](https://arnold117.github.io)
 
@@ -14,7 +14,7 @@ This website is built using the [al-folio](https://github.com/alshedivat/al-foli
 
 - **Research Projects**: Showcase of current and past research work
 - **Blog**: Technical blog posts and research updates
-- **Publications**: (Coming soon) Auto-generated from BibTeX
+- **Publications**: Auto-generated from BibTeX
 - **CV**: Online curriculum vitae
 - **Light/Dark Mode**: Theme switcher for comfortable viewing
 - **Responsive Design**: Optimized for all devices
@@ -55,7 +55,7 @@ bundle exec jekyll serve
 
 ## Customization
 
-Key configuration is in `_config.yml`. See [CUSTOMIZE.md](CUSTOMIZE.md) for detailed instructions.
+Key configuration is in `_config.yml`, CV data in `assets/json/resume.json`, and publications in `_bibliography/papers.bib`.
 
 ## Credits
 
