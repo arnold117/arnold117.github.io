@@ -40,7 +40,7 @@ I am actively seeking **PhD opportunities** to advance AI-driven innovations in 
 
 ## Key Technical Skills
 
-- **AI/ML**: PyTorch • PyTorch Geometric • scikit-learn • GNN (GAT, RGCN, GIN) • VAE • Transformers
+- **AI/ML**: PyTorch • PyTorch Geometric • scikit-learn • GNN (GAT, RGCN, GIN) • VAE • Transformers • LLM post-training (LoRA SFT, GRPO RL)
 - **AI Agents**: LangGraph • DeepAgents • sentence-transformers • asyncio • Qwen/Claude/DeepSeek
 - **Trustworthy AI**: LLM evaluation and audit design • Upstream-first pipeline auditing • Deterministic release gates
 - **Bioinformatics**: RNA-seq • Knowledge Graphs (PrimeKG) • Multi-Omics Integration • KEGG Enrichment
