@@ -12,7 +12,7 @@ toc:
 
 *中文版：[上周我用 grill me 和 AI 对话了一个小时，今天我居然不记得当时决定了什么](/notes/grill-me-forgot-decisions-zh/)*
 
-Today I was asked about a detail in a document I wrote: why I chose this method instead of the usual one. After staring at the document for a while, I still couldn't recall why that decision was made. So I asked my colleague to give me a moment while I went back through the logs to check the details. When I asked Claude to explain, it recalled everything right away: what the situation was at the time, and which options I picked during "grill me". Then I forwarded Claude's answer to him.
+Today I was asked about a detail in a document I wrote: why I chose this method instead of the usual one. After staring at the document for a while, I still couldn't recall why that decision was made. So I asked my colleague to give me a moment while I went back through the logs to check the details. When I asked Claude to explain, it recalled everything right away: what the situation was at the time, and which options I picked during "grill me".
 
 That made me look closely at how I use AI. I use it almost all day, and the skill I use most is "grill me". It walks me through a specific topic with Socratic questioning and turns the result into a document for later use. "Grill me" pushes me to decide on a lot of details I hadn't thought through, but I mostly just give short replies or pick from the options it offers. At first glance, it produces a lot of output. But when I try to recall what I did some time later, or look back at those decisions, my mind is completely blank and I can't say why.
 
